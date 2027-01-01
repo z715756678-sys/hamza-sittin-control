@@ -95,7 +95,13 @@ class HamzaAccessibilityService : AccessibilityService() {
         val nodes = ArrayList<AccessibilityNodeInfo>()
         collect(root, nodes)
         val target = nodes.firstOrNull {
-            if (up) it.canScrollBackward else it.canScrollForward
+            it.actionList.any { action ->
+                action.id == if (up) {
+                    AccessibilityNodeInfo.ACTION_SCROLL_BACKWARD
+                } else {
+                    AccessibilityNodeInfo.ACTION_SCROLL_FORWARD
+                }
+            }
         } ?: return false
         val action = if (up) AccessibilityNodeInfo.ACTION_SCROLL_BACKWARD else AccessibilityNodeInfo.ACTION_SCROLL_FORWARD
         return target.performAction(action)
