@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">حمزه ستين للتحكم الصوتي</string>
+    <string name="accessibility_description">يتيح هذا التطبيق قراءة الشاشة وتنفيذ الأوامر التي توافق عليها بالصوت، مثل فتح التطبيقات والنقر والتمرير والكتابة.</string>
+    <string name="accessibility_label">خدمة HZ للتحكم بالهاتف</string>
+    <string name="status_ready">جاهز للأوامر</string>
+    <string name="status_listening">أستمع إليك...</string>
+    <string name="status_thinking">أفهم الأمر وأجهز التنفيذ...</string>
+    <string name="status_done">تم التنفيذ</string>
+    <string name="status_key_needed">أضف مفتاح Gemini أولًا</string>
+    <string name="status_access_needed">فعّل خدمة التحكم بالهاتف</string>
+    <string name="mic_permission">السماح بالميكروفون</string>
+    <string name="accessibility_permission">تفعيل التحكم بالشاشة</string>
+    <string name="battery_permission">السماح بالتشغيل في الخلفية</string>
+    <string name="setup_key">إعداد مفتاح Gemini</string>
+    <string name="key_hint">ألصق مفتاح Gemini الجديد</string>
+    <string name="save">حفظ واختبار</string>
+    <string name="cancel">إلغاء</string>
+    <string name="tap_to_speak">اضغط وتحدث بالعربية</string>
+    <string name="stop">إيقاف</string>
+    <string name="open_key_page">فتح صفحة مفاتيح Gemini</string>
+    <string name="key_saved">تم حفظ المفتاح واختباره بنجاح</string>
+    <string name="key_invalid">المفتاح غير صالح أو موقوف. أنشئ مفتاحًا جديدًا.</string>
+    <string name="network_error">تعذر الاتصال بـGemini. تحقق من الإنترنت.</string>
+    <string name="mic_error">تعذر تشغيل الميكروفون. امنح الإذن وحاول مرة أخرى.</string>
+    <string name="developer_name">تطوير حمزه ستين</string>
+</resources>
