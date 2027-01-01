@@ -1,1 +1,0 @@
--keep class app.hz.hamza.** { *; }
